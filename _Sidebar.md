@@ -1,7 +1,7 @@
 * [Home](https://github.com/hukihamu/HamNicoVideo/wiki)
 * [ニコレポ](https://github.com/hukihamu/HamNicoVideo/wiki/ニコレポ)
   * [強調表示](https://github.com/hukihamu/HamNicoVideo/wiki/ニコレポ#強調表示)
-  * [強調表示](https://github.com/hukihamu/HamNicoVideo/wiki/ニコレポ#サイドメニュー最小化)
+  * [サイドメニュー最小化](https://github.com/hukihamu/HamNicoVideo/wiki/ニコレポ#サイドメニュー最小化)
 * [動画]()
   * [コンテンツツリーボタン]()
   * [Http動画URL取得]()
