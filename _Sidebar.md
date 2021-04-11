@@ -7,4 +7,4 @@
   * [コンテンツツリーボタン]()
   * [Http動画URL取得]()
   * [カスタムマイリスト]()
-* [オプション]()
+* [オプション](https://github.com/hukihamu/HamNicoVideo/wiki/オプション)
